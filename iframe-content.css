@@ -1,0 +1,22 @@
+/* Hide the original sidebar inside the iframe */
+.sidebar {
+    display: none !important;
+}
+
+/* Let the page content use the available width */
+.layout {
+    display: block !important;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.main-content {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+}
+
+/* Hide the old music player inside each page */
+.music-player {
+    display: none !important;
+}

@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hobbies | Hthr web</title>
+    <link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="iframe-content.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+
+        <h2 class="logo">A little more<br>Everyday</h2>
+
+        <p class="menu-label">MENU</p>
+
+        <nav>
+            <a href="home.html" class="active">✧ Home</a>
+            <a href="hobby.html">✧ Hobbies</a>
+            <a href="gallery.html">✧ Gallery</a>
+            <a href="interests.html">✧ Interests</a>
+            <a href="about.html">✧ About Me</a>
+			<a href="responsive_cards.html">✧ Socials</a>
+			
+        </nav>
+
+        <div class="music-player">
+
+            <audio id="backgroundMusic" loop>
+                <source src="Seasons.mp3.mp3" type="audio/mpeg">
+            </audio>
+
+            <button id="musicButton">▶ Play Music</button>
+
+            <label for="volume">Volume</label>
+
+            <input type="range" id="volume"
+                   min="0" max="1" step="0.1" value="0.5">
+
+        </div>
+
+    </aside>
+
+
+    <main class="main-content">
+
+        <div class="top-line">
+            <p>MY WORLD / 002</p>
+        </div>
+
+
+        <header class="page-heading">
+
+            <p class="small-heading">A FEW THINGS I LOVE</p>
+
+            <h1>My Hobbies.</h1>
+
+            <p>
+                Little activities that make my days more interesting.
+            </p>
+
+        </header>
+
+
+        <!-- FIRST HOBBY -->
+
+        <section class="hobby-feature">
+
+            <div class="hobby-image">
+                <img src="Music.jpg" alt="Listening to music">
+            </div>
+
+            <div class="hobby-description">
+
+                <span>01 / FIRST HOBBY</span>
+
+                <h2>Listening to Music</h2>
+
+                <p>
+                    I listen to music almost everyday as it helps me concentrate and relax.
+					I like exploring new genres of music and sing along.
+                </p>
+
+                <p class="handwritten">
+                    31k minutes on spotify, crazy i know :D
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECOND HOBBY -->
+
+        <section class="hobby-feature reverse">
+
+            <div class="hobby-image">
+                <img src="Photography.jpg" alt="Photography">
+            </div>
+
+            <div class="hobby-description">
+
+                <span>02 / SECOND HOBBY</span>
+
+                <h2>Photography</h2>
+
+                <p>
+                    I enjoy taking pictures and keeping memories
+                    of interesting places, beautiful views and
+                    little everyday moments.
+                </p>
+
+                <p class="handwritten">
+                    capturing memories 
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

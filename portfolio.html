@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hthr Web | My Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <h2 class="logo">A little more<br>Everyday</h2>
+
+        <p class="menu-label">MENU</p>
+
+        <nav>
+            <a href="home.html" target="pageFrame">✧ Home</a>
+            <a href="hobby.html" target="pageFrame">✧ Hobbies</a>
+            <a href="gallery.html" target="pageFrame">✧ Gallery</a>
+            <a href="interests.html" target="pageFrame">✧ Interests</a>
+            <a href="about.html" target="pageFrame">✧ About Me</a>
+            <a href="responsive_cards.html" target="pageFrame">✧ Socials</a>
+        </nav>
+
+        <!-- MUSIC PLAYER -->
+        <div class="music-player">
+
+            <p>♫ MY PLAYLIST</p>
+
+            <audio id="backgroundMusic" loop>
+                <source src="Seasons.mp3.mp3" type="audio/mpeg">
+            </audio>
+
+            <button id="musicButton">▶️ Play Music</button>
+
+            <label for="volume">Volume</label>
+
+            <input type="range" id="volume"
+                   min="0" max="1" step="0.1" value="0.5">
+
+        </div>
+
+    </aside>
+
+    <!-- PAGE CONTENT -->
+    <main class="main-content">
+
+        <iframe
+            src="home.html"
+            name="pageFrame"
+            class="page-frame"
+            title="Portfolio pages">
+        </iframe>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
